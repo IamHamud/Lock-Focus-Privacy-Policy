@@ -103,98 +103,28 @@
 <body>
     <div class="container">
         <h1>Lock &amp; Focus</h1>
-        <p class="subtitle">Privacy Policy &bull; Last updated March 6, 2026</p>
+        <p class="subtitle">Privacy Policy &bull; Last updated December 24, 2026</p>
 
         <div class="hero-banner">
             <div class="shield">&#x1F6E1;</div>
-            <h3>Zero Data Collection</h3>
-            <p>Lock &amp; Focus does not collect, store, or transmit any personal data. No analytics. No tracking. No third-party services. No servers. Everything stays on your Mac.</p>
+            <h3>No developer data collection</h3>
+            <p>Lock &amp; Focus stores your work locally on your Mac. The developer does not collect your tasks, focus history or personal information through the app. No account, advertising, tracking or third-party analytics.</p>
         </div>
-
         <hr class="divider">
-
-        <h2>Overview</h2>
-        <p>Lock &amp; Focus is a macOS productivity app for professionals and students. It integrates with Apple Reminders and Apple Calendar to help you focus on one task at a time through structured timer sessions.</p>
-        <p>This policy details exactly what data the app accesses, how it's handled, and your rights. It's straightforward because our approach is simple: <strong>your data never leaves your device.</strong></p>
-
-        <h2>What's Stored on Your Mac</h2>
-        <p>Everything the app creates lives on your Mac and nowhere else:</p>
-        <ul>
-            <li><strong>Focus session history</strong> — task name, duration, timestamps. Stored via Apple SwiftData. Never uploaded.</li>
-            <li><strong>Preferences</strong> — timer duration, notification toggles, integration settings. Stored in local UserDefaults.</li>
-            <li><strong>Widget data</strong> — active timer state shared between app and widget through a local App Group container.</li>
-        </ul>
-        <p>No accounts. No sign-in. No cloud sync. No registration. You own all of it.</p>
-
-        <h2>What We Do NOT Do</h2>
-        <ul>
-            <li><span class="badge">NONE</span> Personal data collection of any kind</li>
-            <li><span class="badge">NONE</span> Usage tracking, behavior analytics, or telemetry</li>
-            <li><span class="badge">NONE</span> Analytics services (no Google Analytics, Mixpanel, etc.)</li>
-            <li><span class="badge">NONE</span> Crash reporting (no Crashlytics, Sentry, etc.)</li>
-            <li><span class="badge">NONE</span> Ads or ad networks</li>
-            <li><span class="badge">NONE</span> Cookies, pixels, fingerprinting, or tracking tech</li>
-            <li><span class="badge">NONE</span> Selling, sharing, or renting user data</li>
-            <li><span class="badge">NONE</span> Servers that receive data from your device</li>
-            <li><span class="badge">NONE</span> Third-party SDKs or libraries that collect data</li>
-            <li><span class="badge">NONE</span> Network requests — zero internet access, period</li>
-        </ul>
-
-        <h2>Apple Reminders Access</h2>
-        <p>The app uses Apple's EventKit to read and write reminders locally. It can:</p>
-        <ul>
-            <li>Show your incomplete reminders so you can pick a task to focus on.</li>
-            <li>Mark a reminder complete when you finish a session.</li>
-            <li>Create new reminders from within the app.</li>
-        </ul>
-        <p>No reminder data is copied, cached, or sent anywhere. All access is local through Apple's frameworks.</p>
-
-        <h2>Apple Calendar Access</h2>
-        <p>The app uses EventKit to read and write calendar events locally. It can:</p>
-        <ul>
-            <li>Show today's events on the dashboard alongside your tasks.</li>
-            <li>Optionally create a "Focus: [task]" calendar event when a session starts.</li>
-        </ul>
-        <p>Calendar data stays on your Mac. The focus block feature is optional and can be turned off in Settings.</p>
-
-        <h2>Notifications</h2>
-        <p>All notifications are local (Apple's UserNotifications framework). No push servers involved.</p>
-        <ul>
-            <li>Session completion alerts.</li>
-            <li>Optional daily summary at 6:00 PM.</li>
-            <li>Optional streak reminders at 8:00 PM.</li>
-        </ul>
-        <p>All notification preferences can be toggled in Settings.</p>
-
-        <h2>Third-Party Services</h2>
-        <div class="highlight">
-            <p><strong>None.</strong> Lock &amp; Focus is fully self-contained. No analytics, no crash reporters, no ad networks, no social SDKs, no cloud services. The only frameworks used are Apple's on-device APIs: EventKit, SwiftData, WidgetKit, and UserNotifications.</p>
-        </div>
-
-        <h2>Network Activity</h2>
-        <p>Lock &amp; Focus makes <strong>zero network requests</strong>. No server endpoints, no API calls, no background network activity. The app does not access the internet.</p>
-
-        <h2>Data Security</h2>
-        <p>Your data is protected by macOS built-in security: FileVault encryption, App Sandbox, and your system credentials. The app only accesses resources you've explicitly granted permission to.</p>
-
-        <h2>Data Retention &amp; Deletion</h2>
-        <ul>
-            <li>Delete all session history via "Reset All Data" in Settings.</li>
-            <li>Uninstalling the app removes everything.</li>
-            <li>No external data exists to delete.</li>
-        </ul>
-
-        <h2>GDPR, CCPA &amp; International</h2>
-        <p>Compliant by design. We collect no personal data, so there is nothing to process, store, or transfer. No consent management needed. If you're in the EU, UK, California, or anywhere else — no data is held by the developer.</p>
-
-        <h2>Audience &amp; Children's Privacy</h2>
-        <p>Lock &amp; Focus is built for adults and professionals. It is not designed for or marketed to children under 13. The app collects no personal information from anyone, so there is no risk of children's data being collected.</p>
-
-        <h2>Changes to This Policy</h2>
-        <p>If this policy is updated, the date at the top of the page will change. Continued use of the app after changes constitutes acceptance.</p>
-
-        <h2>Contact</h2>
-        <p>Questions about this policy? Reach us through the app's Mac App Store listing or by leaving a review.</p>
+        <h2>What the app stores</h2>
+        <p>Lock &amp; Focus uses local storage for preferences, timer state and focus sessions. Session records can include titles, reminder identifiers, dates and durations. Version 1.2 also stores sheets, tasks, notes, formulas, categories, templates and links between tasks and sessions. Updating may preserve older records.</p>
+        <h2>Widgets and notifications</h2>
+        <p>The Mac app and widget share timer details, including task titles and notes, in a local app group. Widgets and local notifications may show information to anyone who can see your screen. Manage notifications in macOS System Settings.</p>
+        <h2>Optional Calendar and Reminders access</h2>
+        <p>With your permission, the app reads calendar events and reminders to display your day. It can create focus blocks, create reminders and mark reminders complete. Apple or your configured account provider may sync these records across devices. You can revoke access in System Settings under Privacy &amp; Security.</p>
+        <h2>Files and sharing in 1.2</h2>
+        <p>Imported spreadsheet values and templates are copied into local storage. The app can save a local workspace backup before importing data. Exported templates may contain rows and formulas. Review files before sharing them. Copies stored in cloud folders follow the settings of your storage provider.</p>
+        <h2>Network and external services</h2>
+        <p>The app does not upload workspace contents to the developer or an AI service. Opening this policy or other external links uses your browser. GitHub Pages hosts this website and may process web requests under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+        <h2>Retention and deletion</h2>
+        <p>Local data persists until removed. In version 1.2, Settings → Delete → Delete all sheets and tasks clears workspace sheets, tasks, projects and categories. It keeps focus history, saved templates, backups, settings and Apple Reminders. Backups can contain earlier task data. Manage external files, calendar entries and reminders separately. Uninstalling the app may leave local data behind.</p>
+        <h2>Changes and contact</h2>
+        <p>We update the date above when this policy changes. For questions or help removing retained local records, use the support link on the <a href="https://apps.apple.com/app/id6759842246">Mac App Store listing</a>. Please keep private task and calendar information out of public reviews.</p>
 
         <hr class="divider">
         <p class="footer">&copy; 2026 Muhammad Abdul Hakim. All rights reserved. Lock &amp; Focus is an independent macOS application. Apple, macOS, Reminders, Calendar, and WidgetKit are trademarks of Apple Inc.</p>
